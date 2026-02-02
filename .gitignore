@@ -54,3 +54,6 @@ Thumbs.db
 
 # Docker
 .dockerignore
+
+# Ruff
+.ruff_cache/
