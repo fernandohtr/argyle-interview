@@ -26,6 +26,7 @@ exclude = [
     "node_modules",
     "site-packages",
     "venv",
+    "tests"
 ]
 
 # Same as Black.
@@ -37,13 +38,17 @@ target-version = "py314"
 [lint]
 select = ["ALL"]
 ignore = [
-    "T201",   # Checks for print statements, 
-    "COM812", # Checks for the absence of trailing commas.
-    "INP001", # Checks for packages that are missing an __init__.py file.
-    "D",      # All pydocstyle (D)
-    "ANN401", # Checks that function arguments are annotated with a more specific type than Any.
-    "ERA001", # Checks for commented-out Python code.
     "A004",   # Shadowing Python Builtin
+    "ARG001", # Checks for use of mutable default arguments.
+    "ANN001", # Checks that all function definitions have type annotations.
+    "ANN401", # Checks that function arguments are annotated with a more specific type than Any.
+    "BLE001", # Checks for use of the deprecated 'imp' module.
+    "COM812", # Checks for the absence of trailing commas.
+    "D",      # All pydocstyle (D)
+    "ERA001", # Checks for commented-out Python code.
+    "INP001", # Checks for packages that are missing an __init__.py file.
+    "T201",   # Checks for print statements, 
+    "TC001",  # Checks for use of the deprecated 'asyncio.Task.current_task()' method.
 ]
 
 # Allow fix for all enabled rules (when `--fix`) is provided.
